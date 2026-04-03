@@ -1,0 +1,743 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
+	.compiler_invocation	"ctc -f cc10484a --dep-file=sobel.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc37x -D__CPU_TC37X__ --core=tc1.6.2 --fp-model=+float -D__CPU__=tc37x -ID:\\\\Projects\\\\smartcar\\\\monotroch_20 -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\code -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Configurations -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC37A -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Sfr\\\\TC37A\\\\_Reg -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Ssw -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Ssw\\\\TC37A -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Infra\\\\Ssw\\\\TC37A\\\\Tricore -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\If\\\\Ccu6If -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\StdIf -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Bsp -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\SysSe\\\\Math -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Asclin -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Asclin\\\\Asc -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Asclin\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Ccu6 -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Ccu6\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Ccu6\\\\Timer -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Cpu -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Cpu\\\\Irq -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Cpu\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Dma -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Dma\\\\Dma -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Dma\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Evadc -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Evadc\\\\Adc -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Evadc\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Flash -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Flash\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Gpt12 -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Gpt12\\\\IncrEnc -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Gpt12\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Gtm -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Gtm\\\\Atom -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Gtm\\\\Atom\\\\Pwm -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Gtm\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Mtu -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Mtu\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Pms -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Pms\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Port -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Port\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Qspi -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Qspi\\\\SpiMaster -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Qspi\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Scu -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Scu\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Src -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Src\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Stm -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\Stm\\\\Std -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\_Impl -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\_Lib -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\_Lib\\\\DataHandling -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\infineon_libraries\\\\iLLD\\\\TC37A\\\\Tricore\\\\_PinMap -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\zf_common -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\zf_components -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\zf_device -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\libraries\\\\zf_driver -ID:\\\\Projects\\\\smartcar\\\\monotroch_20\\\\user -g2 -w544 -w557 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2004 -o code/sobel.src ../code/sobel.c"
+	.compiler_name		"ctc"
+	;source	'../code/sobel.c'
+
+	
+$TC162
+	
+	.sdecl	'.text.sobel.four_sobel_binarize',code,cluster('four_sobel_binarize')
+	.sect	'.text.sobel.four_sobel_binarize'
+	.align	2
+	
+	.global	four_sobel_binarize
+; Function four_sobel_binarize
+.L12:
+four_sobel_binarize:	.type	func
+	mov	d1,#1
+.L48:
+	j	.L2
+.L3:
+	mov	d2,#1
+.L49:
+	j	.L4
+.L5:
+	add	d0,d1,#-1
+.L83:
+	add	d15,d2,#-1
+.L84:
+	madd	d15,d15,d0,d5
+.L85:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d0,[a15]
+.L86:
+	mov	d15,#60
+.L87:
+	jge.u	d0,d15,.L6
+.L88:
+	madd	d15,d2,d1,d5
+.L89:
+	addsc.a	a15,a5,d15,#0
+.L90:
+	mov	d0,#0
+.L91:
+	st.b	[a15],d0
+.L92:
+	j	.L7
+.L6:
+	add	d0,d1,#-1
+.L93:
+	add	d15,d2,#-1
+.L94:
+	madd	d15,d15,d0,d5
+.L95:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d3,[a15]
+.L50:
+	add	d15,d1,#-1
+.L96:
+	madd	d15,d2,d15,d5
+.L97:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d7,[a15]
+.L52:
+	add	d0,d1,#-1
+.L98:
+	add	d15,d2,#1
+.L99:
+	madd	d15,d15,d0,d5
+.L100:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d8,[a15]
+.L53:
+	add	d15,d2,#-1
+.L101:
+	madd	d15,d15,d1,d5
+.L102:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d9,[a15]
+.L55:
+	add	d15,d2,#1
+.L103:
+	madd	d15,d15,d1,d5
+.L104:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d10,[a15]
+.L56:
+	add	d0,d1,#1
+.L105:
+	add	d15,d2,#-1
+.L106:
+	madd	d15,d15,d0,d5
+.L107:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d11,[a15]
+.L57:
+	add	d15,d1,#1
+.L108:
+	madd	d15,d2,d15,d5
+.L109:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d12,[a15]
+.L58:
+	add	d0,d1,#1
+.L110:
+	add	d15,d2,#1
+.L111:
+	madd	d15,d15,d0,d5
+.L112:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d15,[a15]
+.L60:
+	mov	d14,#2
+.L113:
+	mov	d0,d3
+.L62:
+	rsub	d0,#0
+.L51:
+	mov	d13,#2
+.L114:
+	msub	d0,d0,d9,d13
+.L63:
+	sub	d0,d11
+.L115:
+	add	d0,d8
+.L116:
+	madd	d0,d0,d10,d14
+.L117:
+	add	d0,d15
+	extr.u	d13,d0,#0,#16
+.L64:
+	mov	d0,#2
+.L65:
+	madd	d0,d3,d7,d0
+.L66:
+	add	d0,d8
+.L118:
+	sub	d0,d11
+.L119:
+	mov	d14,#2
+.L120:
+	msub	d0,d0,d12,d14
+.L121:
+	sub	d0,d15
+	extr.u	d14,d0,#0,#16
+.L67:
+	mov	d0,#2
+.L122:
+	madd	d0,d7,d8,d0
+.L123:
+	sub	d0,d9
+.L124:
+	add	d0,d10
+.L125:
+	mov	d8,#2
+.L54:
+	msub	d0,d0,d11,d8
+.L126:
+	sub	d0,d12
+	extr.u	d8,d0,#0,#16
+.L68:
+	mov	d0,#2
+.L69:
+	madd	d0,d3,d9,d0
+.L70:
+	add	d12,d0
+.L59:
+	sub	d12,d7
+.L127:
+	mov	d0,#2
+.L128:
+	msub	d0,d12,d10,d0
+.L129:
+	sub	d0,d15
+	extr.u	d0,d0,#0,#16
+.L71:
+	abs	d15,d13
+.L61:
+	abs	d3,d14
+.L130:
+	add	d15,d3
+.L131:
+	abs	d3,d8
+.L132:
+	add	d15,d3
+.L133:
+	abs	d0,d0
+.L72:
+	add	d15,d0
+	extr.u	d15,d15,#0,#16
+.L73:
+	jge.u	d4,d15,.L8
+.L134:
+	madd	d15,d2,d1,d5
+.L74:
+	addsc.a	a15,a4,d15,#0
+	ld.bu	d0,[a15]
+.L135:
+	mov	d15,#60
+.L136:
+	jge.u	d15,d0,.L9
+.L137:
+	mov	d0,#255
+.L138:
+	j	.L10
+.L9:
+.L8:
+	mov	d0,#0
+.L10:
+	madd	d15,d2,d1,d5
+.L139:
+	addsc.a	a15,a5,d15,#0
+.L140:
+	st.b	[a15],d0
+.L7:
+	add	d2,#1
+.L4:
+	add	d15,d5,#-1
+.L141:
+	jlt	d2,d15,.L5
+.L142:
+	add	d1,#1
+.L2:
+	add	d15,d6,#-1
+.L143:
+	jlt	d1,d15,.L3
+.L144:
+	ret
+.L22:
+	
+__four_sobel_binarize_function_end:
+	.size	four_sobel_binarize,__four_sobel_binarize_function_end-four_sobel_binarize
+.L21:
+	; End of function
+	
+	.calls	'four_sobel_binarize','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L14:
+	.word	376
+	.half	3
+	.word	.L15
+	.byte	4
+.L13:
+	.byte	1
+	.byte	'../code/sobel.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Projects\\smartcar\\monotroch_20\\Debug\\',0,12,1
+	.word	.L16
+.L29:
+	.byte	2
+	.byte	'int',0,4,5,3
+	.byte	'__abs',0
+	.word	152
+	.byte	1,1,1,1,4
+	.word	152
+	.byte	0
+.L27:
+	.byte	2
+	.byte	'unsigned char',0,1,8,5
+	.word	180
+.L23:
+	.byte	6
+	.word	197
+.L25:
+	.byte	6
+	.word	180
+.L34:
+	.byte	2
+	.byte	'unsigned short int',0,2,7,2
+	.byte	'short int',0,2,5,7
+	.byte	'__wchar_t',0,1,1,1
+	.word	234
+	.byte	2
+	.byte	'unsigned int',0,4,7,7
+	.byte	'__size_t',0,1,1,1
+	.word	265
+	.byte	8,1,6
+	.word	298
+	.byte	7
+	.byte	'__codeptr',0,1,1,1
+	.word	300
+	.byte	7
+	.byte	'__intptr_t',0,1,1,1
+	.word	152
+	.byte	7
+	.byte	'__uintptr_t',0,1,1,1
+	.word	265
+	.byte	7
+	.byte	'uint8_t',0,2,242,1,41
+	.word	180
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L15:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,46,1,3,8,73,19,54,15,39,12
+	.byte	63,12,60,12,0,0,4,5,0,73,19,0,0,5,38,0,73,19,0,0,6,15,0,73,19,0,0,7,22,0,3,8,58,15,59,15,57,15,73,19,0
+	.byte	0,8,21,0,54,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L16:
+	.word	.L76-.L75
+.L75:
+	.half	3
+	.word	.L78-.L77
+.L77:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'D:\\App\\AURIX-Studio-1.10.2\\tools\\Compilers\\Tasking_1.1r8\\ctc\\include\\',0,0
+	.byte	'../code/sobel.c',0,0,0,0
+	.byte	'stdint.h',0,1,0,0,0
+.L78:
+.L76:
+	.sdecl	'.debug_info',debug,cluster('four_sobel_binarize')
+	.sect	'.debug_info'
+.L17:
+	.word	543
+	.half	3
+	.word	.L18
+	.byte	4,1
+	.byte	'../code/sobel.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'D:\\Projects\\smartcar\\monotroch_20\\Debug\\',0,12,1
+	.word	.L20,.L19
+	.byte	2
+	.word	.L13
+	.byte	3
+	.byte	'four_sobel_binarize',0,1,21,6,1,1,1
+	.word	.L12,.L22,.L11
+	.byte	4
+	.byte	'in',0,1,21,41
+	.word	.L23,.L24
+	.byte	4
+	.byte	'out',0,1,21,54
+	.word	.L25,.L26
+	.byte	4
+	.byte	'threshold',0,1,21,67
+	.word	.L27,.L28
+	.byte	4
+	.byte	'WIDTH',0,1,21,82
+	.word	.L29,.L30
+	.byte	4
+	.byte	'HEIGHT',0,1,21,93
+	.word	.L29,.L31
+	.byte	5
+	.word	.L12,.L22
+	.byte	6
+	.byte	'x',0,1,22,9
+	.word	.L29,.L32
+	.byte	6
+	.byte	'y',0,1,22,12
+	.word	.L29,.L33
+	.byte	5
+	.word	.L6,.L7
+	.byte	6
+	.byte	'p00',0,1,32,22
+	.word	.L34,.L35
+	.byte	6
+	.byte	'p01',0,1,33,22
+	.word	.L34,.L36
+	.byte	6
+	.byte	'p02',0,1,34,22
+	.word	.L34,.L37
+	.byte	6
+	.byte	'p10',0,1,35,22
+	.word	.L34,.L38
+	.byte	6
+	.byte	'p12',0,1,37,22
+	.word	.L34,.L39
+	.byte	6
+	.byte	'p20',0,1,38,22
+	.word	.L34,.L40
+	.byte	6
+	.byte	'p21',0,1,39,22
+	.word	.L34,.L41
+	.byte	6
+	.byte	'p22',0,1,40,22
+	.word	.L34,.L42
+	.byte	6
+	.byte	'gx',0,1,43,22
+	.word	.L34,.L43
+	.byte	6
+	.byte	'gy',0,1,44,22
+	.word	.L34,.L44
+	.byte	6
+	.byte	'g45',0,1,45,22
+	.word	.L34,.L45
+	.byte	6
+	.byte	'g135',0,1,46,22
+	.word	.L34,.L46
+	.byte	6
+	.byte	'mag',0,1,50,22
+	.word	.L34,.L47
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('four_sobel_binarize')
+	.sect	'.debug_abbrev'
+.L18:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('four_sobel_binarize')
+	.sect	'.debug_line'
+.L19:
+	.word	.L80-.L79
+.L79:
+	.half	3
+	.word	.L82-.L81
+.L81:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../code/sobel.c',0,0,0,0,0
+.L82:
+	.byte	5,12,7,0,5,2
+	.word	.L12
+	.byte	3,24,1,5,31,9
+	.half	.L48-.L12
+	.byte	1,5,16,9
+	.half	.L3-.L48
+	.byte	3,1,1,5,34,9
+	.half	.L49-.L3
+	.byte	1,5,21,9
+	.half	.L5-.L49
+	.byte	3,1,1,5,35,9
+	.half	.L83-.L5
+	.byte	1,5,31,9
+	.half	.L84-.L83
+	.byte	1,5,18,9
+	.half	.L85-.L84
+	.byte	1,5,41,9
+	.half	.L86-.L85
+	.byte	1,5,13,9
+	.half	.L87-.L86
+	.byte	1,5,31,7,9
+	.half	.L88-.L87
+	.byte	3,1,1,5,20,9
+	.half	.L89-.L88
+	.byte	1,5,36,9
+	.half	.L90-.L89
+	.byte	1,5,35,9
+	.half	.L91-.L90
+	.byte	1,5,17,9
+	.half	.L92-.L91
+	.byte	3,1,1,5,33,9
+	.half	.L6-.L92
+	.byte	3,3,1,5,47,9
+	.half	.L93-.L6
+	.byte	1,5,43,9
+	.half	.L94-.L93
+	.byte	1,5,30,9
+	.half	.L95-.L94
+	.byte	1,5,33,9
+	.half	.L50-.L95
+	.byte	3,1,1,5,43,9
+	.half	.L96-.L50
+	.byte	1,5,30,9
+	.half	.L97-.L96
+	.byte	1,5,33,9
+	.half	.L52-.L97
+	.byte	3,1,1,5,47,9
+	.half	.L98-.L52
+	.byte	1,5,43,9
+	.half	.L99-.L98
+	.byte	1,5,30,9
+	.half	.L100-.L99
+	.byte	1,5,47,9
+	.half	.L53-.L100
+	.byte	3,1,1,5,43,9
+	.half	.L101-.L53
+	.byte	1,5,30,9
+	.half	.L102-.L101
+	.byte	1,5,47,9
+	.half	.L55-.L102
+	.byte	3,2,1,5,43,9
+	.half	.L103-.L55
+	.byte	1,5,30,9
+	.half	.L104-.L103
+	.byte	1,5,33,9
+	.half	.L56-.L104
+	.byte	3,1,1,5,47,9
+	.half	.L105-.L56
+	.byte	1,5,43,9
+	.half	.L106-.L105
+	.byte	1,5,30,9
+	.half	.L107-.L106
+	.byte	1,5,33,9
+	.half	.L57-.L107
+	.byte	3,1,1,5,43,9
+	.half	.L108-.L57
+	.byte	1,5,30,9
+	.half	.L109-.L108
+	.byte	1,5,33,9
+	.half	.L58-.L109
+	.byte	3,1,1,5,47,9
+	.half	.L110-.L58
+	.byte	1,5,43,9
+	.half	.L111-.L110
+	.byte	1,5,30,9
+	.half	.L112-.L111
+	.byte	1,5,54,9
+	.half	.L60-.L112
+	.byte	3,3,1,5,28,9
+	.half	.L113-.L60
+	.byte	1,5,27,9
+	.half	.L62-.L113
+	.byte	1,5,34,9
+	.half	.L51-.L62
+	.byte	1,5,32,9
+	.half	.L114-.L51
+	.byte	1,5,40,9
+	.half	.L63-.L114
+	.byte	1,5,46,9
+	.half	.L115-.L63
+	.byte	1,5,52,9
+	.half	.L116-.L115
+	.byte	1,5,60,9
+	.half	.L117-.L116
+	.byte	1,5,34,9
+	.half	.L64-.L117
+	.byte	3,1,1,5,32,9
+	.half	.L65-.L64
+	.byte	1,5,40,9
+	.half	.L66-.L65
+	.byte	1,5,46,9
+	.half	.L118-.L66
+	.byte	1,5,54,9
+	.half	.L119-.L118
+	.byte	1,5,52,9
+	.half	.L120-.L119
+	.byte	1,5,60,9
+	.half	.L121-.L120
+	.byte	1,5,34,9
+	.half	.L67-.L121
+	.byte	3,1,1,5,32,9
+	.half	.L122-.L67
+	.byte	1,5,40,9
+	.half	.L123-.L122
+	.byte	1,5,46,9
+	.half	.L124-.L123
+	.byte	1,5,54,9
+	.half	.L125-.L124
+	.byte	1,5,52,9
+	.half	.L54-.L125
+	.byte	1,5,60,9
+	.half	.L126-.L54
+	.byte	1,5,35,9
+	.half	.L68-.L126
+	.byte	3,1,1,5,33,9
+	.half	.L69-.L68
+	.byte	1,5,41,9
+	.half	.L70-.L69
+	.byte	1,5,47,9
+	.half	.L59-.L70
+	.byte	1,5,55,9
+	.half	.L127-.L59
+	.byte	1,5,53,9
+	.half	.L128-.L127
+	.byte	1,5,61,9
+	.half	.L129-.L128
+	.byte	1,5,28,9
+	.half	.L71-.L129
+	.byte	3,4,1,5,38,9
+	.half	.L61-.L71
+	.byte	1,5,36,9
+	.half	.L130-.L61
+	.byte	1,5,48,9
+	.half	.L131-.L130
+	.byte	1,5,46,9
+	.half	.L132-.L131
+	.byte	1,5,57,9
+	.half	.L133-.L132
+	.byte	1,5,56,9
+	.half	.L72-.L133
+	.byte	1,5,35,9
+	.half	.L73-.L72
+	.byte	3,3,1,5,65,7,9
+	.half	.L134-.L73
+	.byte	1,5,54,9
+	.half	.L74-.L134
+	.byte	1,5,70,9
+	.half	.L135-.L74
+	.byte	1,5,69,9
+	.half	.L136-.L135
+	.byte	1,5,74,7,9
+	.half	.L137-.L136
+	.byte	1,5,80,9
+	.half	.L138-.L137
+	.byte	1,5,74,9
+	.half	.L8-.L138
+	.byte	1,5,27,9
+	.half	.L10-.L8
+	.byte	1,5,16,9
+	.half	.L139-.L10
+	.byte	1,5,32,9
+	.half	.L140-.L139
+	.byte	1,5,36,9
+	.half	.L7-.L140
+	.byte	3,101,1,5,31,9
+	.half	.L4-.L7
+	.byte	1,5,34,9
+	.half	.L141-.L4
+	.byte	1,5,33,7,9
+	.half	.L142-.L141
+	.byte	3,127,1,5,28,9
+	.half	.L2-.L142
+	.byte	1,5,31,9
+	.half	.L143-.L2
+	.byte	1,5,1,7,9
+	.half	.L144-.L143
+	.byte	3,31,1,7,9
+	.half	.L21-.L144
+	.byte	0,1,1
+.L80:
+	.sdecl	'.debug_ranges',debug,cluster('four_sobel_binarize')
+	.sect	'.debug_ranges'
+.L20:
+	.word	-1,.L12,0,.L21-.L12,0,0
+	.sdecl	'.debug_loc',debug,cluster('four_sobel_binarize')
+	.sect	'.debug_loc'
+.L31:
+	.word	-1,.L12,0,.L22-.L12
+	.half	1
+	.byte	86
+	.word	0,0
+.L30:
+	.word	-1,.L12,0,.L22-.L12
+	.half	1
+	.byte	85
+	.word	0,0
+.L11:
+	.word	-1,.L12,0,.L22-.L12
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L46:
+	.word	-1,.L12,.L71-.L12,.L72-.L12
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L45:
+	.word	-1,.L12,.L68-.L12,.L7-.L12
+	.half	1
+	.byte	88
+	.word	0,0
+.L43:
+	.word	-1,.L12,.L64-.L12,.L7-.L12
+	.half	1
+	.byte	93
+	.word	0,0
+.L44:
+	.word	-1,.L12,.L67-.L12,.L7-.L12
+	.half	1
+	.byte	94
+	.word	0,0
+.L24:
+	.word	-1,.L12,0,.L22-.L12
+	.half	1
+	.byte	100
+	.word	0,0
+.L47:
+	.word	-1,.L12,.L73-.L12,.L74-.L12
+	.half	1
+	.byte	95
+	.word	0,0
+.L26:
+	.word	-1,.L12,0,.L22-.L12
+	.half	1
+	.byte	101
+	.word	0,0
+.L35:
+	.word	-1,.L12,.L50-.L12,.L51-.L12
+	.half	1
+	.byte	83
+	.word	.L62-.L12,.L63-.L12
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L65-.L12,.L66-.L12
+	.half	1
+	.byte	83
+	.word	.L69-.L12,.L70-.L12
+	.half	1
+	.byte	83
+	.word	0,0
+.L36:
+	.word	-1,.L12,.L52-.L12,.L7-.L12
+	.half	1
+	.byte	87
+	.word	0,0
+.L37:
+	.word	-1,.L12,.L53-.L12,.L54-.L12
+	.half	1
+	.byte	88
+	.word	0,0
+.L38:
+	.word	-1,.L12,.L55-.L12,.L7-.L12
+	.half	1
+	.byte	89
+	.word	0,0
+.L39:
+	.word	-1,.L12,.L56-.L12,.L7-.L12
+	.half	1
+	.byte	90
+	.word	0,0
+.L40:
+	.word	-1,.L12,.L57-.L12,.L7-.L12
+	.half	1
+	.byte	91
+	.word	0,0
+.L41:
+	.word	-1,.L12,.L58-.L12,.L59-.L12
+	.half	1
+	.byte	92
+	.word	0,0
+.L42:
+	.word	-1,.L12,.L60-.L12,.L61-.L12
+	.half	1
+	.byte	95
+	.word	0,0
+.L28:
+	.word	-1,.L12,0,.L22-.L12
+	.half	1
+	.byte	84
+	.word	0,0
+.L32:
+	.word	-1,.L12,.L49-.L12,.L2-.L12
+	.half	1
+	.byte	82
+	.word	0,0
+.L33:
+	.word	-1,.L12,.L48-.L12,.L22-.L12
+	.half	1
+	.byte	81
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L145:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('four_sobel_binarize')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L145,.L12,.L22-.L12
+	.byte	8,18,8,19,8,22,8,23
+	; Module end
